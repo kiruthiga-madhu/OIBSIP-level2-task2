@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Tribute Page in 3D</title>
+<style>
+  body {
+    background: linear-gradient(145deg, #1a1a1a, #333);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    color: #e0e0e0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 20px;
+  }
+  .tribute-container {
+    background: #222;
+    border-radius: 20px;
+    box-shadow:
+      10px 10px 20px #111,
+      -10px -10px 20px #333;
+    max-width: 700px;
+    padding: 30px;
+    text-align: center;
+    transform-style: preserve-3d;
+    perspective: 1000px;
+  }
+  h1 {
+    font-size: 3rem;
+    color: #00ff99;
+    margin-bottom: 10px;
+    text-shadow: 0 0 10px #00ff99;
+  }
+  img {
+    width: 300px;
+    max-width: 90%;
+    border-radius: 15px;
+    box-shadow:
+      8px 8px 15px #111,
+      -8px -8px 15px #333;
+    margin: 20px auto;
+    display: block;
+    transform: rotateY(15deg);
+    transition: transform 0.4s ease;
+  }
+  img:hover {
+    transform: rotateY(0deg) scale(1.05);
+  }
+  p {
+    font-size: 1.2rem;
+    line-height: 1.6;
+    margin: 20px 0;
+    text-align: justify;
+  }
+  .link-button {
+    display: inline-block;
+    padding: 12px 25px;
+    margin-top: 25px;
+    background: #00ff99;
+    color: #222;
+    font-weight: bold;
+    border-radius: 50px;
+    text-decoration: none;
+    box-shadow:
+      6px 6px 12px #00cc77,
+      -6px -6px 12px #33ff88;
+    transition: all 0.3s ease;
+  }
+  .link-button:hover {
+    box-shadow: inset 6px 6px 12px #00cc77, inset -6px -6px 12px #33ff88;
+    transform: scale(1.1);
+  }
+</style>
+</head>
+<body>
+  <div class="tribute-container" role="main">
+    <h1>Tribute to Ada Lovelace</h1>
+    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a4/Ada_Lovelace_portrait.jpg/440px-Ada_Lovelace_portrait.jpg" alt="Portrait of Ada Lovelace" />
+    <p>
+      Ada Lovelace, often recognized as the world's first computer programmer, was an extraordinary mathematician and visionary. She foresaw the potential of computing machines beyond mere calculation and dreamed of their application in art and science.
+    </p>
+    <p>
+      Her work on Charles Babbage's early mechanical general-purpose computer, the Analytical Engine, introduced the concept of an algorithm, making her a pioneering figure in computer science. Her legacy continues to inspire generations of scientists and technologists.
+    </p>
+    <a class="link-button" href="https://en.wikipedia.org/wiki/Ada_Lovelace" target="_blank" rel="noopener noreferrer">Learn More</a>
+  </div>
+</body>
+</html>
